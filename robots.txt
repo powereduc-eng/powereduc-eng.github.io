@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://powereduc-eng.github.io/sitemap.xml
