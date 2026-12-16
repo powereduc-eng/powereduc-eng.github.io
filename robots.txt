@@ -1,4 +1,4 @@
+# powereduc-eng.github.io redirects to the English site at
+# https://powereduc-kr.github.io/en/ — sitemap lives at https://powereduc-kr.github.io/sitemap.xml
 User-agent: *
 Allow: /
-
-Sitemap: https://powereduc-eng.github.io/sitemap.xml
